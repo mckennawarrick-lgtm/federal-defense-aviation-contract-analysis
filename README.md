@@ -1,2 +1,2 @@
 # federal-contract-awards-data-cleaning
-Cleaning, standardizing, and analyzing NTSB aviation accident data using SQL.
+Cleaning, standardizing, and analyzing Federal Contract Awards data using SQL.
