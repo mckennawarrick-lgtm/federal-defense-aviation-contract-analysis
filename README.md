@@ -9,4 +9,4 @@ This project focuses on cleaning and analyzing federal contract award data obtai
 | Fiscal Year Range | FY2022–2027 |
 | Funding Agency | Department of Defense |
 | NAICS | 336411, 336412, 336413 |
-| Download Date | ... |
+| Download Date | 12/20/2026 |
