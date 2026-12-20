@@ -8,6 +8,5 @@ This project focuses on cleaning and analyzing federal contract award data obtai
 | Dataset | Contracts – Prime Transactions |
 | Fiscal Year Range | FY2020–Present |
 | Funding Agency | Department of Defense |
-| Awarding Agency | Department of Defense |
 | NAICS | 336411, 336412, 336413 |
 | Download Date | ... |
