@@ -6,7 +6,7 @@ This project focuses on cleaning and analyzing federal contract award data obtai
 |---|---|
 | Data Source | USAspending.gov |
 | Dataset | Contracts – Prime Transactions |
-| Fiscal Year Range | FY2020–2026 |
+| Fiscal Year Range | FY2022–2027 |
 | Funding Agency | Department of Defense |
 | NAICS | 336411, 336412, 336413 |
 | Download Date | ... |
