@@ -1,5 +1,5 @@
 # Federal Defense Aviation Contract Analysis
-This project focuses on cleaning and analyzing federal contract award data obtained from USAspending.gov.
+This project analyzes how concentrated U.S. Department of Defense aviation contract spending is among major contractors, and how that concentration has changed over time.
 
 ## Data Collection Parameters
 | Parameter | Selection |
